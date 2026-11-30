@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Page
+    x:Class="Stillroot.App.Pages.DashboardPage"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    NavigationCacheMode="Required">
+    <ScrollViewer>
+        <StackPanel Padding="36,28,36,36" Spacing="16">
+            <StackPanel Spacing="2">
+                <TextBlock Text="Dashboard" Style="{StaticResource PageTitleStyle}" />
+                <TextBlock x:Name="HostText" Text="Waiting for the first reading..." Style="{StaticResource MutedTextStyle}"
+                           AutomationProperties.AutomationId="DashboardHostText" />
+            </StackPanel>
+
+            <InfoBar x:Name="StreamInfo" IsOpen="False" Severity="Warning" IsClosable="True" AutomationProperties.AutomationId="DashboardInfo" />
+
+            <Grid ColumnSpacing="16" RowSpacing="16">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="*" />
+                </Grid.ColumnDefinitions>
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto" />
+                    <RowDefinition Height="Auto" />
+                </Grid.RowDefinitions>
+
+                <Border Grid.Row="0" Grid.Column="0" Style="{StaticResource CardStyle}">
+                    <StackPanel Spacing="10">
+                        <TextBlock Text="Health" Style="{StaticResource CardHeaderStyle}" />
+                        <Grid x:Name="HealthHost" HorizontalAlignment="Center">
+                            <StackPanel HorizontalAlignment="Center" VerticalAlignment="Center">
+                                <TextBlock x:Name="HealthScoreValue" Text="&#x2014;" FontSize="40" FontWeight="SemiBold"
+                                           HorizontalAlignment="Center" AutomationProperties.AutomationId="HealthScoreValue" />
+                                <TextBlock Text="of 100" HorizontalAlignment="Center" Style="{StaticResource CaptionTextBlockStyle}"
+                                           Foreground="{ThemeResource TextFillColorSecondaryBrush}" />
+                            </StackPanel>
+                        </Grid>
+                        <TextBlock x:Name="HealthMessageText" Text=" " HorizontalAlignment="Center" TextAlignment="Center"
+                                   TextWrapping="Wrap" Style="{StaticResource MutedTextStyle}" AutomationProperties.AutomationId="HealthMessage" />
+                    </StackPanel>
+                </Border>
+
+                <Border Grid.Row="0" Grid.Column="1" Style="{StaticResource CardStyle}">
+                    <StackPanel Spacing="8">
+                        <TextBlock Text="CPU" Style="{StaticResource CardHeaderStyle}" />
+                        <TextBlock x:Name="CpuValue" Text="&#x2014;" Style="{StaticResource MetricTextStyle}" AutomationProperties.AutomationId="CpuValue" />
+                        <Grid x:Name="CpuMeterHost" />
+                        <TextBlock x:Name="CpuDetail" Text=" " Style="{StaticResource MutedTextStyle}" />
+                        <StackPanel x:Name="CoresHost" Spacing="5" Margin="0,4,0,0" />
+                    </StackPanel>
+                </Border>
+
+                <Border Grid.Row="0" Grid.Column="2" Style="{StaticResource CardStyle}">
+                    <StackPanel Spacing="8">
+                        <TextBlock Text="Memory" Style="{StaticResource CardHeaderStyle}" />
+                        <TextBlock x:Name="MemoryValue" Text="&#x2014;" Style="{StaticResource MetricTextStyle}" AutomationProperties.AutomationId="MemoryValue" />
+                        <Grid x:Name="MemoryMeterHost" />
+                        <TextBlock x:Name="MemoryDetail" Text=" " Style="{StaticResource MutedTextStyle}" />
+                        <TextBlock x:Name="SwapDetail" Text=" " Style="{StaticResource MutedTextStyle}" />
+                    </StackPanel>
+                </Border>
+
+                <Border Grid.Row="1" Grid.Column="0" Style="{StaticResource CardStyle}">
+                    <StackPanel Spacing="8">
+                        <TextBlock Text="Disks" Style="{StaticResource CardHeaderStyle}" />
+                        <StackPanel x:Name="DisksHost" Spacing="12" AutomationProperties.AutomationId="DisksList" />
+                        <TextBlock x:Name="DiskIoText" Text=" " Style="{StaticResource MutedTextStyle}" />
+                    </StackPanel>
+                </Border>
+
+                <Border Grid.Row="1" Grid.Column="1" Style="{StaticResource CardStyle}">
+                    <StackPanel Spacing="8">
+                        <TextBlock Text="Network" Style="{StaticResource CardHeaderStyle}" />
+                        <Grid ColumnSpacing="16">
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="*" />
+                                <ColumnDefinition Width="*" />
+                            </Grid.ColumnDefinitions>
+                            <StackPanel>
+                                <TextBlock Text="Down" Style="{StaticResource CaptionTextBlockStyle}" Foreground="{ThemeResource TextFillColorSecondaryBrush}" />
+                                <TextBlock x:Name="RxValue" Text="&#x2014;" Style="{StaticResource MetricTextStyle}" AutomationProperties.AutomationId="NetworkDown" />
+                            </StackPanel>
+                            <StackPanel Grid.Column="1">
+                                <TextBlock Text="Up" Style="{StaticResource CaptionTextBlockStyle}" Foreground="{ThemeResource TextFillColorSecondaryBrush}" />
+                                <TextBlock x:Name="TxValue" Text="&#x2014;" Style="{StaticResource MetricTextStyle}" />
+                            </StackPanel>
+                        </Grid>
+                        <Canvas x:Name="Sparkline" Height="64" Margin="0,6,0,0" />
+                        <TextBlock x:Name="NetworkDetail" Text=" " Style="{StaticResource MutedTextStyle}" />
+                    </StackPanel>
+                </Border>
+
+                <Border Grid.Row="1" Grid.Column="2" Style="{StaticResource CardStyle}">
+                    <StackPanel Spacing="8">
+                        <TextBlock Text="Busiest processes" Style="{StaticResource CardHeaderStyle}" />
+                        <StackPanel x:Name="ProcessesHost" Spacing="6" />
+                    </StackPanel>
+                </Border>
+            </Grid>
+        </StackPanel>
+    </ScrollViewer>
+</Page>

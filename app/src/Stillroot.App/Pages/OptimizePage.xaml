@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Page
+    x:Class="Stillroot.App.Pages.OptimizePage"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    NavigationCacheMode="Required">
+    <ScrollViewer>
+        <StackPanel Padding="36,28,36,36" Spacing="14" MaxWidth="1100" HorizontalAlignment="Stretch">
+            <StackPanel Spacing="2">
+                <TextBlock Text="Optimize" Style="{StaticResource PageTitleStyle}" />
+                <TextBlock Text="Health checks and quick maintenance such as a DNS cache flush. Steps that need administrator rights are skipped."
+                           Style="{StaticResource MutedTextStyle}" />
+            </StackPanel>
+
+            <StackPanel Orientation="Horizontal" Spacing="8">
+                <Button x:Name="PreviewButton" Click="OnPreview" Style="{StaticResource AccentButtonStyle}"
+                        AutomationProperties.AutomationId="OptimizePreviewButton" AutomationProperties.Name="Preview optimize">
+                    <StackPanel Orientation="Horizontal" Spacing="6">
+                        <FontIcon Glyph="&#xE721;" FontSize="14" />
+                        <TextBlock Text="Preview (dry run)" />
+                    </StackPanel>
+                </Button>
+                <Button x:Name="RunButton" Click="OnRun" IsEnabled="False" AutomationProperties.AutomationId="OptimizeRunButton"
+                        AutomationProperties.Name="Optimize now">
+                    <StackPanel Orientation="Horizontal" Spacing="6">
+                        <FontIcon Glyph="&#xE945;" FontSize="14" />
+                        <TextBlock Text="Optimize now..." />
+                    </StackPanel>
+                </Button>
+                <Button x:Name="CancelButton" Content="Stop" Click="OnCancel" IsEnabled="False" AutomationProperties.AutomationId="OptimizeCancelButton" />
+            </StackPanel>
+
+            <StackPanel x:Name="ProgressPanel" Spacing="6" Visibility="Collapsed">
+                <ProgressBar IsIndeterminate="True" />
+                <TextBlock x:Name="ProgressText" Text=" " Style="{StaticResource MutedTextStyle}" />
+            </StackPanel>
+
+            <InfoBar x:Name="Info" IsOpen="False" AutomationProperties.AutomationId="OptimizeInfo" />
+
+            <Border Style="{StaticResource CardStyle}">
+                <StackPanel Spacing="4">
+                    <TextBlock x:Name="SummaryHeading" Text="Not previewed yet" Style="{StaticResource CaptionTextBlockStyle}"
+                               Foreground="{ThemeResource TextFillColorSecondaryBrush}" />
+                    <TextBlock x:Name="SummaryText" Text="Run a preview to see what Stillroot would check and change." Style="{StaticResource SubtitleTextBlockStyle}"
+                               TextWrapping="Wrap" AutomationProperties.AutomationId="OptimizeSummaryText" />
+                </StackPanel>
+            </Border>
+
+            <StackPanel x:Name="ReportHost" Spacing="12" AutomationProperties.AutomationId="OptimizeReport" />
+        </StackPanel>
+    </ScrollViewer>
+</Page>

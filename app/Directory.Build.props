@@ -1,0 +1,29 @@
+<Project>
+  <!-- Shared by every project under app\. MSBuild stops its upward search here. -->
+  <PropertyGroup>
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Deterministic>true</Deterministic>
+    <!-- Owner of the original Stillroot code. Mole (engine\mole) keeps its own authors and GPL-3.0 licence. -->
+    <Company>Manis</Company>
+    <Authors>Manis</Authors>
+    <Product>Stillroot for Windows</Product>
+    <Copyright>Copyright 2026 Manis. All rights reserved.</Copyright>
+    <!-- All rights reserved is no SPDX licence: the licence is the file app\LICENSE, never a PackageLicenseExpression. -->
+    <PackageLicenseFile>LICENSE</PackageLicenseFile>
+    <Version>0.3.1</Version>
+    <SatelliteResourceLanguages>en</SatelliteResourceLanguages>
+    <GenerateDocumentationFile>false</GenerateDocumentationFile>
+    <!-- No local path in a shipped binary (r5-review #3): no PDB in any build or publish, and every path the
+         compiler records is mapped from Root (the folder above app\, which also holds .tools and its NuGet
+         packages) to /_/. build.ps1 -Stage package scans every zip entry for the user, profile and host names. -->
+    <DebugType>none</DebugType>
+    <DebugSymbols>false</DebugSymbols>
+    <StillrootRoot>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\'))</StillrootRoot>
+    <PathMap>$(StillrootRoot)=/_/</PathMap>
+  </PropertyGroup>
+  <ItemGroup>
+    <None Include="$(MSBuildThisFileDirectory)LICENSE" Pack="true" PackagePath="" Visible="false" />
+  </ItemGroup>
+</Project>

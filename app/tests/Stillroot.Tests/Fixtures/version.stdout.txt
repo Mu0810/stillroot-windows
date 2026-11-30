@@ -1,0 +1,6 @@
+Mole version 1.47.0
+Windows: Microsoft Windows 11 Pro 10.0.26300
+Architecture: AMD64
+PowerShell: 5.1.26100.10068
+Disk Free: 270.74GB
+Install: Portable

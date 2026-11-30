@@ -1,0 +1,81 @@
+{
+  "scan_status": "partial",
+  "path": "",
+  "overview": true,
+  "entries": [
+    {
+      "scan_status": "complete",
+      "name": "Local Disk (C:)",
+      "path": "C:\\",
+      "size": 79403819008,
+      "is_dir": true
+    },
+    {
+      "scan_status": "complete",
+      "name": "New Volume (D:)",
+      "path": "D:\\",
+      "size": 23777198080,
+      "is_dir": true
+    },
+    {
+      "scan_status": "partial",
+      "name": "User AppData",
+      "path": "C:\\Users\\sample\\AppData",
+      "size": 11042602827,
+      "is_dir": true
+    },
+    {
+      "scan_status": "complete",
+      "name": "Home",
+      "path": "C:\\Users\\sample",
+      "size": 5906278511,
+      "is_dir": true
+    },
+    {
+      "scan_status": "partial",
+      "name": "Program Files",
+      "path": "C:\\Program Files",
+      "size": 3213263673,
+      "is_dir": true
+    },
+    {
+      "scan_status": "complete",
+      "name": "Program Files (x86)",
+      "path": "C:\\Program Files (x86)",
+      "size": 2293381771,
+      "is_dir": true
+    },
+    {
+      "scan_status": "complete",
+      "name": "npm Cache",
+      "path": "C:\\Users\\sample\\AppData\\Local\\npm-cache",
+      "size": 1287828265,
+      "is_dir": true,
+      "insight": true
+    },
+    {
+      "scan_status": "partial",
+      "name": "ProgramData",
+      "path": "C:\\ProgramData",
+      "size": 608254549,
+      "is_dir": true
+    },
+    {
+      "scan_status": "complete",
+      "name": "pip Cache",
+      "path": "C:\\Users\\sample\\AppData\\Local\\pip\\Cache",
+      "size": 9316749,
+      "is_dir": true,
+      "insight": true
+    },
+    {
+      "scan_status": "complete",
+      "name": "Temp Files",
+      "path": "C:\\Users\\sample\\AppData\\Local\\Temp",
+      "size": 299993,
+      "is_dir": true,
+      "insight": true
+    }
+  ],
+  "total_size": 103181017088
+}

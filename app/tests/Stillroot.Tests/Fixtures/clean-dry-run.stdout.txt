@@ -1,0 +1,35 @@
+
+[1;35mClean Your Windows[0m
+
+[33mDry Run Mode[0m - Preview only, no deletions
+
+[34m?[0m Microsoft Windows 11 Pro | Free space: 271.71GB
+
+[1;35m? User essentials[0m
+  [0;32mû [0mNothing to tidy
+
+[1;35m? Browser caches[0m
+  [0;33m	 [0mEdge Cache [0;33m(2 items, 142.9MB dry)[0m
+  [0;33m	 [0mEdge Code Cache [0;33m(2 items, 34.3MB dry)[0m
+  [0;33m	 [0mEdge GPUCache [0;33m(5 items, 1.6MB dry)[0m
+  [0;33m	 [0mEdge ShaderCache [0;33m(5 items, 544KB dry)[0m
+
+[1;35m? Application caches[0m
+  [0;33m	 [0mKiro cache [0;33m(2 items, 144B dry)[0m
+  [0;33m	 [0mKiro cache [0;33m(5 items, 544KB dry)[0m
+
+[1;35m? Developer tools[0m
+  [0;33m	 [0mBun cache
+  [0;33m	 [0mpip cache
+  [0;33m	 [0mNuGet HTTP cache [0;33m(1 item, 554.3MB dry)[0m
+
+[1;35m? Applications[0m
+  [0;33m	 [0mOneDrive logs (>7d old) [0;33m(30 items, 2.7MB dry)[0m
+
+======================================================================
+[0;34mDry run complete - no changes made[0m
+Potential space: [0;32m736.8MB[0m | Items: 54
+Free space: 271.71GB
+Detailed file list: C:\Users\sample\.config\mole\clean-list.txt
+======================================================================
+

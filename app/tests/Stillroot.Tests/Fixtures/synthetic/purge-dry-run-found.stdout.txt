@@ -1,0 +1,30 @@
+
+[1;35mPurge Project Artifacts[0m
+
+  [0;36m [0mSearching in 2 directories...
+
+Found [33m2[0m projects with [33m1.25GB[0m of artifacts
+
+[33mThe following will be cleaned (1.25GB):[0m
+
+   ~\Projects\web-shop (1.13GB)
+      [90mnode_modules - 1.01GB[0m
+      [90mdist - 120.0MB[0m
+   ~\Projects\rust-tool (122.9MB)
+      [90mtarget - 122.9MB[0m
+
+
+[1;35mCleaning Project Artifacts[0m
+
+[34m?[0m ~\Projects\web-shop
+  [0;33m	 [0mnode_modules [0;33m(1.01GB dry)[0m
+  [0;33m	 [0mdist [0;33m(120.0MB dry)[0m
+[34m?[0m ~\Projects\rust-tool
+  [0;33m	 [0mtarget [0;33m(122.9MB dry)[0m
+
+======================================================================
+[0;34mDry run complete - no changes made[0m
+Potential space: [0;32m1.25GB[0m | Items: 3
+Free space: 271.70GB
+======================================================================
+

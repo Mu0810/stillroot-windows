@@ -1,0 +1,85 @@
+# Mole Cleanup Preview - 2026-11-30 02:52:49
+#
+# How to protect files:
+# 1. Copy any path below to C:\Users\sample\.config\mole\whitelist.txt
+# 2. Run: mo clean --whitelist
+#
+
+# Edge Cache
+C:\Users\sample\AppData\Local\Microsoft\Edge\User Data\Default\Cache\Cache_Data
+C:\Users\sample\AppData\Local\Microsoft\Edge\User Data\Default\Cache\No_Vary_Search
+
+# Edge Code Cache
+C:\Users\sample\AppData\Local\Microsoft\Edge\User Data\Default\Code Cache\js
+C:\Users\sample\AppData\Local\Microsoft\Edge\User Data\Default\Code Cache\wasm
+
+# Edge GPUCache
+C:\Users\sample\AppData\Local\Microsoft\Edge\User Data\Default\GPUCache\data_0
+C:\Users\sample\AppData\Local\Microsoft\Edge\User Data\Default\GPUCache\data_1
+C:\Users\sample\AppData\Local\Microsoft\Edge\User Data\Default\GPUCache\data_2
+C:\Users\sample\AppData\Local\Microsoft\Edge\User Data\Default\GPUCache\data_3
+C:\Users\sample\AppData\Local\Microsoft\Edge\User Data\Default\GPUCache\index
+
+# Edge ShaderCache
+C:\Users\sample\AppData\Local\Microsoft\Edge\User Data\ShaderCache\data_0
+C:\Users\sample\AppData\Local\Microsoft\Edge\User Data\ShaderCache\data_1
+C:\Users\sample\AppData\Local\Microsoft\Edge\User Data\ShaderCache\data_2
+C:\Users\sample\AppData\Local\Microsoft\Edge\User Data\ShaderCache\data_3
+C:\Users\sample\AppData\Local\Microsoft\Edge\User Data\ShaderCache\index
+
+# Sample cache
+C:\Users\sample\AppData\Roaming\Sample\Cache\Cache_Data
+C:\Users\sample\AppData\Roaming\Sample\Cache\No_Vary_Search
+
+# Sample cache
+C:\Users\sample\AppData\Roaming\Sample\Code Cache\js
+C:\Users\sample\AppData\Roaming\Sample\Code Cache\wasm
+
+# Sample cache
+C:\Users\sample\AppData\Roaming\Sample\GPUCache\data_0
+C:\Users\sample\AppData\Roaming\Sample\GPUCache\data_1
+C:\Users\sample\AppData\Roaming\Sample\GPUCache\data_2
+C:\Users\sample\AppData\Roaming\Sample\GPUCache\data_3
+C:\Users\sample\AppData\Roaming\Sample\GPUCache\index
+
+# Bun cache
+C:\Users\sample\.bun\install\cache
+
+# pip cache
+c:\Users\sample\appdata\local\pip\cache
+
+# NuGet HTTP cache
+C:\Users\sample\AppData\Local\NuGet\v3-cache\670c1461c29885f9aa22c281d8b7da90845b38e4$ps_api.nuget.org_v3_index.json
+
+# OneDrive logs (>7d old)
+C:\Users\sample\AppData\Local\Microsoft\OneDrive\setup\logs\Install-2026-11-15.0631.11628.1.aodl
+C:\Users\sample\AppData\Local\Microsoft\OneDrive\setup\logs\Install-2026-11-15.0631.11628.1.odl
+C:\Users\sample\AppData\Local\Microsoft\OneDrive\setup\logs\Install-PerUser-2026-11-15.0631.1692.1.aodl
+C:\Users\sample\AppData\Local\Microsoft\OneDrive\setup\logs\Install-PerUser-2026-11-15.0631.1692.1.odl
+C:\Users\sample\AppData\Local\Microsoft\OneDrive\setup\logs\Install-PerUser_2026-10-27_231552_11620-10392.log
+C:\Users\sample\AppData\Local\Microsoft\OneDrive\setup\logs\Install-PerUser_2026-11-15_063118_1692-7220.log
+C:\Users\sample\AppData\Local\Microsoft\OneDrive\setup\logs\Install_2026-10-27_124426_11612-6284.log
+C:\Users\sample\AppData\Local\Microsoft\OneDrive\setup\logs\Install_2026-10-27_231536_11336-8016.log
+C:\Users\sample\AppData\Local\Microsoft\OneDrive\setup\logs\Install_2026-10-27_231617_4340-2240.log
+C:\Users\sample\AppData\Local\Microsoft\OneDrive\setup\logs\Install_2026-11-06_162057_2152-10656.log
+C:\Users\sample\AppData\Local\Microsoft\OneDrive\setup\logs\Install_2026-11-06_163052_10608-13844.log
+C:\Users\sample\AppData\Local\Microsoft\OneDrive\setup\logs\Install_2026-11-15_063117_11628-13364.log
+C:\Users\sample\AppData\Local\Microsoft\OneDrive\setup\logs\Install_2026-11-15_063136_14236-5240.log
+C:\Users\sample\AppData\Local\Microsoft\OneDrive\setup\logs\StandaloneUpdate_2026-10-25_130901_6064-14148.log
+C:\Users\sample\AppData\Local\Microsoft\OneDrive\setup\logs\StandaloneUpdate_2026-10-26_144557_10068-6108.log
+C:\Users\sample\AppData\Local\Microsoft\OneDrive\setup\logs\StandaloneUpdate_2026-10-26_144557_16328-16332.log
+C:\Users\sample\AppData\Local\Microsoft\OneDrive\setup\logs\StandaloneUpdate_2026-10-27_125514_9952-3484.log
+C:\Users\sample\AppData\Local\Microsoft\OneDrive\setup\logs\StandaloneUpdate_2026-10-27_231448_3340-8840.log
+C:\Users\sample\AppData\Local\Microsoft\OneDrive\setup\logs\StandaloneUpdate_2026-10-28_001613_7064-15096.log
+C:\Users\sample\AppData\Local\Microsoft\OneDrive\setup\logs\StandaloneUpdate_2026-11-06_162549_15352-15356.log
+C:\Users\sample\AppData\Local\Microsoft\OneDrive\setup\logs\StandaloneUpdate_2026-11-06_162550_15328-15332.log
+C:\Users\sample\AppData\Local\Microsoft\OneDrive\setup\logs\Update_2026-10-26_092108_8660-10680.log
+C:\Users\sample\AppData\Local\Microsoft\OneDrive\setup\logs\Update_2026-10-27_090137_15944-7552.log
+C:\Users\sample\AppData\Local\Microsoft\OneDrive\setup\logs\Update_2026-10-27_091554_11152-11156.log
+C:\Users\sample\AppData\Local\Microsoft\OneDrive\setup\logs\Update_2026-10-27_124425_4508-8224.log
+C:\Users\sample\AppData\Local\Microsoft\OneDrive\setup\logs\Update_2026-10-27_231614_11244-4972.log
+C:\Users\sample\AppData\Local\Microsoft\OneDrive\setup\logs\Update_2026-10-28_130006_7848-10072.log
+C:\Users\sample\AppData\Local\Microsoft\OneDrive\setup\logs\Update_2026-11-06_144146_3216-6492.log
+C:\Users\sample\AppData\Local\Microsoft\OneDrive\setup\logs\Update_2026-11-06_162056_11192-11196.log
+C:\Users\sample\AppData\Local\Microsoft\OneDrive\setup\logs\Update_2026-11-15_063135_7192-12212.log
+

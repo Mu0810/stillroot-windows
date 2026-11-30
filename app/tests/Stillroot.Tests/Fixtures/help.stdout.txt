@@ -1,0 +1,36 @@
+[0;32m __  __       _      [0m
+[0;32m|  \/  | ___ | | ___ [0m
+[0;32m| |\/| |/ _ \| |/ _ \[0m
+[0;32m| |  | | (_) | |  __/[0m  [0;34mhttps://mole.fit/windows[0m
+[0;32m|_|  |_|\___/|_|\___|[0m  [0;32mDeep clean and optimize your PC.[0m
+
+[0;34mCOMMANDS[0m
+  [0;32mmo                          [0m Main menu
+  [0;32mmo clean                    [0m Free up disk space
+  [0;32mmo uninstall                [0m Remove apps completely
+  [0;32mmo optimize                 [0m Refresh caches and services
+  [0;32mmo analyze                  [0m Explore disk usage
+  [0;32mmo status                   [0m Monitor system health
+  [0;32mmo purge                    [0m Remove old project artifacts
+  [0;32mmo installer                [0m Find and remove installer files
+  [0;32mmo history                  [0m Review cleanup activity
+  [0;32mmo update                   [0m Update to latest version
+  [0;32mmo remove                   [0m Remove Mole from system
+  [0;32mmo --help                   [0m Show help
+  [0;32mmo --version                [0m Show version
+
+  [0;32mmo clean --dry-run          [0m Preview cleanup
+  [0;32mmo clean --whitelist        [0m Manage protected paths
+  [0;32mmo clean --system           [0m Include system cleanup (run as administrator)
+  [0;32mmo optimize --dry-run       [0m Preview optimization
+  [0;32mmo uninstall --dry-run      [0m Preview app uninstall
+  [0;32mmo purge --dry-run          [0m Preview project purge
+  [0;32mmo installer --dry-run      [0m Preview installer cleanup
+  [0;32mmo remove --dry-run         [0m Preview Mole removal
+  [0;32mmo purge --paths            [0m Configure scan directories
+  [0;32mmo history --json           [0m Export cleanup history
+  [0;32mmo analyze D:\              [0m Analyze another drive
+
+[0;34mOPTIONS[0m
+  [0;32m--debug                     [0m Show detailed operation logs
+

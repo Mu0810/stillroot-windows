@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Page
+    x:Class="Stillroot.App.Pages.EngineErrorPage"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <ScrollViewer>
+        <StackPanel Padding="36,28" Spacing="16" MaxWidth="900" HorizontalAlignment="Left">
+            <TextBlock Text="The engine cannot start" Style="{StaticResource PageTitleStyle}" AutomationProperties.AutomationId="EngineErrorTitle" />
+            <InfoBar IsOpen="True" IsClosable="False" Severity="Error" Title="Stillroot will not run an engine it cannot verify."
+                     Message="Nothing was run. Reinstall Stillroot, or run build.ps1 again so the engine and its hash list are copied together." />
+            <Border Style="{StaticResource CardStyle}">
+                <StackPanel Spacing="8">
+                    <TextBlock Text="What the check found" Style="{StaticResource CardHeaderStyle}" />
+                    <TextBlock x:Name="ProblemsText" TextWrapping="Wrap" IsTextSelectionEnabled="True" AutomationProperties.AutomationId="EngineProblems" />
+                </StackPanel>
+            </Border>
+            <Border Style="{StaticResource CardStyle}">
+                <StackPanel Spacing="6">
+                    <TextBlock Text="Where Stillroot looked" Style="{StaticResource CardHeaderStyle}" />
+                    <TextBlock x:Name="EnginePathText" TextWrapping="Wrap" IsTextSelectionEnabled="True" />
+                    <TextBlock x:Name="ManifestPathText" TextWrapping="Wrap" IsTextSelectionEnabled="True" Style="{StaticResource MutedTextStyle}" />
+                </StackPanel>
+            </Border>
+        </StackPanel>
+    </ScrollViewer>
+</Page>

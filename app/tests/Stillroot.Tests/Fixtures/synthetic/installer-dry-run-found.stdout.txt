@@ -1,0 +1,20 @@
+
+[1;35mInstaller Files[0m
+
+Found [33m2[0m installers with [33m180.5MB[0m
+
+
+[33mThe following will be moved to the Recycle Bin (180.5MB):[0m
+
+   setup-tool-2.1.msi (120.0MB)
+   driver-pack.msi (60.5MB)
+
+
+  [0;33m	 [0msetup-tool-2.1.msi [0;33m(120.0MB dry)[0m
+  [0;33m	 [0mdriver-pack.msi [0;33m(60.5MB dry)[0m
+
+======================================================================
+[0;34mDry run complete - no changes made[0m
+Would move to Recycle Bin: [0;32m180.5MB[0m | Items: 2
+======================================================================
+

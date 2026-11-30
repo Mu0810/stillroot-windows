@@ -1,0 +1,7 @@
+
+[1;35mPurge Project Artifacts[0m
+
+  [0;36m [0mSearching in 1 directories...
+
+[32mû[0m No cleanable artifacts found
+

@@ -1,0 +1,47 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Settings from spike\SPIKE.md: unpackaged, self-contained WinUI 3, x64 and ARM64. -->
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows10.0.19041.0</TargetFramework>
+    <TargetPlatformMinVersion>10.0.17763.0</TargetPlatformMinVersion>
+    <RootNamespace>Stillroot.App</RootNamespace>
+    <AssemblyName>Stillroot</AssemblyName>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <Platforms>x64;ARM64</Platforms>
+    <RuntimeIdentifiers>win-x64;win-arm64</RuntimeIdentifiers>
+    <UseWinUI>true</UseWinUI>
+    <EnableMsixTooling>true</EnableMsixTooling>
+    <WindowsPackageType>None</WindowsPackageType>
+    <WindowsAppSDKSelfContained>true</WindowsAppSDKSelfContained>
+    <SelfContained>true</SelfContained>
+    <!-- Program.cs owns Main so the selftest switch can run before any window exists. -->
+    <DefineConstants>$(DefineConstants);DISABLE_XAML_GENERATED_MAIN</DefineConstants>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.WindowsAppSDK" Version="2.7.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Stillroot.Core\Stillroot.Core.csproj" />
+    <!-- The embedded console (ConPTY + xterm.js in WebView2). Publish puts its page at <app>\ConsoleWeb\. -->
+    <ProjectReference Include="..\Stillroot.Console\Stillroot.Console.csproj" />
+  </ItemGroup>
+
+  <!--
+    dotnet publish of an unpackaged WinUI 3 app leaves out the loose .xbf files (compiled XAML) that the app
+    loads at start; without them the published exe dies with 0xC000027B (console task, CONSOLE.md item 5).
+    Copy every .xbf the build made into the publish folder at the same relative path. build.ps1 then checks
+    that each XAML file has its .xbf there.
+  -->
+  <Target Name="StillrootPublishXbf" AfterTargets="Publish">
+    <ItemGroup>
+      <_StillrootXbf Include="$(OutDir)**\*.xbf" />
+    </ItemGroup>
+    <Error Condition="'@(_StillrootXbf)' == ''" Text="No .xbf files in $(OutDir): the published app would not start." />
+    <Copy SourceFiles="@(_StillrootXbf)"
+          DestinationFiles="@(_StillrootXbf->'$([MSBuild]::EnsureTrailingSlash('$(PublishDir)'))%(RecursiveDir)%(Filename)%(Extension)')"
+          SkipUnchangedFiles="true" />
+    <Message Importance="high" Text="Published @(_StillrootXbf->Count()) .xbf files to $(PublishDir)" />
+  </Target>
+</Project>

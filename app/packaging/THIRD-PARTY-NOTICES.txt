@@ -1,0 +1,45 @@
+Stillroot for Windows {{VERSION}} ({{ARCH}}): third-party notices
+
+This zip ships the parts below. Each keeps its own licence; the full texts are at the paths named.
+
+1. Mole for Windows 1.47.0 (folder engine\mole)
+   Licence:  GNU General Public License v3.0 (GPL-3.0); full text in engine\mole\LICENSE
+   Source:   https://github.com/tw93/Mole, tag V1.47.0-windows, commit {{MOLE_COMMIT}}
+             https://github.com/tw93/Mole/tree/V1.47.0-windows
+   Included: engine\source\{{MOLE_SOURCE_ZIP}}, the GitHub archive of that tag
+             (https://github.com/tw93/Mole/archive/refs/tags/V1.47.0-windows.zip, fetched once and pinned:
+             SHA256 {{MOLE_SOURCE_SHA256}}; its zip comment is the commit id).
+   Binaries: mole-1.47.0-x64.zip of the V1.47.0-windows release, unmodified
+             (https://github.com/tw93/Mole/releases/tag/V1.47.0-windows, SHA256 {{MOLE_ZIP_SHA256}}).
+   Stillroot runs Mole as a separate program (engine\mole\mo.exe) through its command line.
+{{ARM64_NOTE}}
+2. xterm.js 6.0.0 (@xterm/xterm, folder ConsoleWeb\vendor\xterm)
+   Licence:  MIT; full text in ConsoleWeb\vendor\xterm\LICENSE
+   Source:   https://github.com/xtermjs/xterm.js
+
+3. @xterm/addon-fit 0.11.0 (folder ConsoleWeb\vendor\addon-fit)
+   Licence:  MIT; full text in ConsoleWeb\vendor\addon-fit\LICENSE
+   Source:   https://github.com/xtermjs/xterm.js
+
+4. .NET 10 runtime 10.0.15 (Microsoft.NETCore.App, bundled self-contained)
+   Licence:  MIT; full text in licenses\dotnet-LICENSE.txt, third-party notices in licenses\dotnet-THIRD-PARTY-NOTICES.txt
+   Source:   https://github.com/dotnet/runtime
+
+5. Windows App SDK 2.7.0 (Microsoft.WindowsAppSDK and its packages, among them WinUI 3; bundled self-contained)
+   Licence:  Microsoft Software License Terms, Microsoft Windows App SDK; full text in licenses\WindowsAppSDK-license.txt,
+             notices in licenses\WindowsAppSDK-NOTICE.txt
+   Project:  https://github.com/microsoft/WindowsAppSDK
+   It brings Windows ML 2.5.96 (Microsoft.Windows.AI.MachineLearning) with ONNX Runtime (onnxruntime.dll,
+   Microsoft.ML.OnnxRuntime.dll) and DirectML (DirectML.dll):
+   Licence:  Microsoft Software License Terms, Microsoft Windows ML Runtime; full text in licenses\WindowsML-license.txt,
+             notices in licenses\WindowsML-ThirdPartyNotices.txt
+
+6. C#/WinRT (CsWinRT) 2.2.0: its runtime WinRT.Runtime.dll, and Microsoft.Windows.SDK.NET.dll (the Windows SDK
+   projection made with it, package Microsoft.Windows.SDK.NET.Ref 10.0.19041.57)
+   Licence:  CsWinRT: MIT, full text in licenses\CsWinRT-LICENSE.txt (https://github.com/microsoft/CsWinRT).
+             The projection: Windows SDK licence terms (https://aka.ms/WinSDKLicenseURL).
+
+7. WebView2 SDK 1.0.3719.77 (Microsoft.Web.WebView2.Core.dll, WebView2Loader.dll and their projections)
+   Licence:  BSD-style licence of Microsoft; full text in licenses\WebView2-LICENSE.txt, notices in licenses\WebView2-NOTICE.txt
+   Project:  https://aka.ms/webview
+   The WebView2 Runtime itself is not included.

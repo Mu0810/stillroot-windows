@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Page
+    x:Class="Stillroot.App.Pages.SettingsPage"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <ScrollViewer>
+        <StackPanel Padding="36,28,36,36" Spacing="14" MaxWidth="1000" HorizontalAlignment="Stretch">
+            <TextBlock Text="Settings &amp; About" Style="{StaticResource PageTitleStyle}" />
+
+            <Border Style="{StaticResource CardStyle}">
+                <Grid ColumnSpacing="16" RowSpacing="8">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="140" />
+                        <ColumnDefinition Width="*" />
+                    </Grid.ColumnDefinitions>
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto" />
+                        <RowDefinition Height="Auto" />
+                        <RowDefinition Height="Auto" />
+                        <RowDefinition Height="Auto" />
+                        <RowDefinition Height="Auto" />
+                        <RowDefinition Height="Auto" />
+                    </Grid.RowDefinitions>
+                    <TextBlock Grid.ColumnSpan="2" Text="Engine" Style="{StaticResource CardHeaderStyle}" />
+                    <TextBlock Grid.Row="1" Text="Engine version" Style="{StaticResource MutedTextStyle}" />
+                    <TextBlock x:Name="EngineVersionText" Grid.Row="1" Grid.Column="1" Text="&#x2014;" IsTextSelectionEnabled="True"
+                               AutomationProperties.AutomationId="EngineVersionText" />
+                    <TextBlock Grid.Row="2" Text="Location" Style="{StaticResource MutedTextStyle}" />
+                    <TextBlock x:Name="EnginePathText" Grid.Row="2" Grid.Column="1" Text="&#x2014;" TextWrapping="Wrap" IsTextSelectionEnabled="True"
+                               AutomationProperties.AutomationId="EnginePathText" />
+                    <TextBlock Grid.Row="3" Text="Signed by" Style="{StaticResource MutedTextStyle}" />
+                    <TextBlock x:Name="EngineSignerText" Grid.Row="3" Grid.Column="1" Text="&#x2014;" TextWrapping="Wrap"
+                               AutomationProperties.AutomationId="EngineSignerText" />
+                    <TextBlock Grid.Row="4" Text="Integrity" Style="{StaticResource MutedTextStyle}" />
+                    <TextBlock x:Name="EngineIntegrityText" Grid.Row="4" Grid.Column="1" Text="&#x2014;" TextWrapping="Wrap"
+                               AutomationProperties.AutomationId="EngineIntegrityText" />
+                    <TextBlock Grid.Row="5" Text="Mode" Style="{StaticResource MutedTextStyle}" />
+                    <Grid Grid.Row="5" Grid.Column="1" ColumnSpacing="8">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="Auto" />
+                            <ColumnDefinition Width="*" />
+                        </Grid.ColumnDefinitions>
+                        <Border x:Name="ModeBadge" CornerRadius="4" Padding="8,2" BorderThickness="1" VerticalAlignment="Top"
+                                AutomationProperties.AutomationId="SettingsSafeModeBadge">
+                            <TextBlock x:Name="ModeBadgeText" FontSize="11" FontWeight="SemiBold" />
+                        </Border>
+                        <TextBlock x:Name="ModeText" Grid.Column="1" TextWrapping="Wrap" Style="{StaticResource MutedTextStyle}" />
+                    </Grid>
+                </Grid>
+            </Border>
+
+            <Border x:Name="SafeLogCard" Style="{StaticResource CardStyle}">
+                <StackPanel Spacing="6">
+                    <TextBlock Text="Commands safe mode refused" Style="{StaticResource CardHeaderStyle}" />
+                    <TextBlock x:Name="SafeLogText" Text="None yet." TextWrapping="Wrap" IsTextSelectionEnabled="True" FontFamily="Consolas" FontSize="12"
+                               AutomationProperties.AutomationId="SafeModeLogText" />
+                    <TextBlock x:Name="SafeLogPath" Style="{StaticResource CaptionTextBlockStyle}" Foreground="{ThemeResource TextFillColorTertiaryBrush}" IsTextSelectionEnabled="True" />
+                </StackPanel>
+            </Border>
+
+            <Border Style="{StaticResource CardStyle}">
+                <StackPanel Spacing="8">
+                    <TextBlock Text="Protected paths (whitelist.txt)" Style="{StaticResource CardHeaderStyle}" />
+                    <TextBlock Style="{StaticResource MutedTextStyle}"
+                               Text="One full path or wildcard per line; lines starting with # are notes. Clean never touches these. Saving keeps a dated backup and writes UTF-8 with a BOM, as the cleanup engine reads it." />
+                    <TextBox x:Name="WhitelistEditor" AcceptsReturn="True" TextWrapping="NoWrap" MinHeight="140" MaxHeight="280" FontFamily="Consolas"
+                             ScrollViewer.HorizontalScrollBarVisibility="Auto" ScrollViewer.VerticalScrollBarVisibility="Auto"
+                             AutomationProperties.AutomationId="WhitelistEditor" AutomationProperties.Name="Whitelist" />
+                    <StackPanel Orientation="Horizontal" Spacing="8">
+                        <Button Content="Save" Style="{StaticResource AccentButtonStyle}" Click="OnSaveWhitelist" AutomationProperties.AutomationId="WhitelistSaveButton" />
+                        <Button Content="Revert" Click="OnRevertWhitelist" AutomationProperties.AutomationId="WhitelistRevertButton" />
+                    </StackPanel>
+                    <TextBlock x:Name="WhitelistStatus" Text=" " TextWrapping="Wrap" Style="{StaticResource MutedTextStyle}" AutomationProperties.AutomationId="WhitelistStatus" />
+                </StackPanel>
+            </Border>
+
+            <Border Style="{StaticResource CardStyle}">
+                <StackPanel Spacing="8">
+                    <TextBlock Text="Purge search folders (purge_paths.txt)" Style="{StaticResource CardHeaderStyle}" />
+                    <TextBlock Style="{StaticResource MutedTextStyle}"
+                               Text="One folder per line. Missing folders are skipped; with none, the cleanup engine searches Documents, Projects, Code, workspace, repos and similar folders in your profile." />
+                    <TextBox x:Name="PurgePathsEditor" AcceptsReturn="True" TextWrapping="NoWrap" MinHeight="110" MaxHeight="240" FontFamily="Consolas"
+                             ScrollViewer.HorizontalScrollBarVisibility="Auto" ScrollViewer.VerticalScrollBarVisibility="Auto"
+                             AutomationProperties.AutomationId="PurgePathsEditor" AutomationProperties.Name="Purge search folders" />
+                    <StackPanel Orientation="Horizontal" Spacing="8">
+                        <Button Content="Save" Style="{StaticResource AccentButtonStyle}" Click="OnSavePurgePaths" AutomationProperties.AutomationId="PurgePathsSaveButton" />
+                        <Button Content="Revert" Click="OnRevertPurgePaths" AutomationProperties.AutomationId="PurgePathsRevertButton" />
+                    </StackPanel>
+                    <TextBlock x:Name="PurgePathsStatus" Text=" " TextWrapping="Wrap" Style="{StaticResource MutedTextStyle}" AutomationProperties.AutomationId="PurgePathsStatus" />
+                </StackPanel>
+            </Border>
+
+            <Border Style="{StaticResource CardStyle}">
+                <StackPanel Spacing="10">
+                    <TextBlock Text="About" Style="{StaticResource CardHeaderStyle}" />
+                    <TextBlock x:Name="AboutText" TextWrapping="Wrap" IsTextSelectionEnabled="True" AutomationProperties.AutomationId="AboutText" />
+                    <TextBlock x:Name="EngineCreditText" Text="Cleaning engine: Mole by tw93 and contributors, GPL-3.0, included unmodified." TextWrapping="Wrap" IsTextSelectionEnabled="True"
+                               AutomationProperties.AutomationId="EngineCreditText" />
+                    <StackPanel Spacing="2">
+                        <TextBlock Text="Mole by tw93" Style="{StaticResource BodyStrongTextBlockStyle}" />
+                        <TextBlock Style="{StaticResource MutedTextStyle}" Text="Stillroot runs the Mole CLI for Windows, unmodified, as its engine. Mole is licensed under the GNU General Public License v3.0." />
+                        <HyperlinkButton Content="github.com/tw93/Mole" NavigateUri="https://github.com/tw93/Mole" Padding="0,4" AutomationProperties.AutomationId="MoleLink" />
+                        <Expander Header="Mole license (LICENSE from the engine folder)" HorizontalAlignment="Stretch" HorizontalContentAlignment="Stretch">
+                            <ScrollViewer MaxHeight="320">
+                                <TextBlock x:Name="MoleLicenseText" FontFamily="Consolas" FontSize="12" TextWrapping="Wrap" IsTextSelectionEnabled="True"
+                                           AutomationProperties.AutomationId="MoleLicenseText" />
+                            </ScrollViewer>
+                        </Expander>
+                    </StackPanel>
+                    <StackPanel Spacing="2">
+                        <TextBlock Text="xterm.js" Style="{StaticResource BodyStrongTextBlockStyle}" />
+                        <TextBlock Style="{StaticResource MutedTextStyle}" Text="The console view uses xterm.js, licensed under the MIT License." />
+                        <HyperlinkButton Content="github.com/xtermjs/xterm.js" NavigateUri="https://github.com/xtermjs/xterm.js" Padding="0,4" />
+                        <Expander Header="xterm.js license (MIT)" HorizontalAlignment="Stretch" HorizontalContentAlignment="Stretch">
+                            <TextBlock x:Name="XtermLicenseText" FontFamily="Consolas" FontSize="12" TextWrapping="Wrap" IsTextSelectionEnabled="True" />
+                        </Expander>
+                    </StackPanel>
+                </StackPanel>
+            </Border>
+        </StackPanel>
+    </ScrollViewer>
+</Page>

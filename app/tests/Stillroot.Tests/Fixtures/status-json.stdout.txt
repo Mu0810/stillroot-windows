@@ -1,0 +1,152 @@
+{
+  "collected_at": "2026-11-30T02:51:48.8261586+05:30",
+  "host": "sample-pc",
+  "platform": "windows 10.0.26300",
+  "uptime": "1h 4m",
+  "uptime_seconds": 3847,
+  "procs": 289,
+  "hardware": {
+    "model": "Sample Laptop",
+    "cpu_model": "Sample CPU 4C",
+    "total_ram": "19.8 GB",
+    "disk_size": "346.2 GB",
+    "os_version": "Windows 11 26H2",
+    "refresh_rate": "60Hz"
+  },
+  "health_score": 95,
+  "health_score_msg": "Excellent: Battery Service Soon",
+  "cpu": {
+    "usage": 43.40909090909091,
+    "per_core": [
+      40,
+      30,
+      40,
+      63.63636363636363
+    ],
+    "per_core_estimated": false,
+    "core_count": 2,
+    "logical_cpu": 4
+  },
+  "memory": {
+    "used": 11365351424,
+    "total": 21247614976,
+    "available": 9882263552,
+    "used_percent": 53.49001022861908,
+    "swap_used": 30494720,
+    "swap_total": 1342177280,
+    "cached": 11180085248,
+    "pressure": ""
+  },
+  "disks": [
+    {
+      "mount": "C:\\",
+      "device": "C:",
+      "used": 81003704320,
+      "total": 371710750720,
+      "used_percent": 21.79213384684103,
+      "fstype": "NTFS",
+      "external": false,
+      "smart_status": ""
+    },
+    {
+      "mount": "D:\\",
+      "device": "D:",
+      "used": 18403835904,
+      "total": 139356794880,
+      "used_percent": 13.206270939172738,
+      "fstype": "NTFS",
+      "external": false,
+      "smart_status": ""
+    }
+  ],
+  "disk_io": {
+    "read_rate": 0,
+    "write_rate": 0
+  },
+  "network": [
+    {
+      "name": "Wi-Fi",
+      "rx_rate_mbs": 23.055543899536133,
+      "tx_rate_mbs": 0.20691871643066406,
+      "ip": "192.0.2.10"
+    }
+  ],
+  "network_history": {
+    "rx_history": [
+      23.055543899536133
+    ],
+    "tx_history": [
+      0.20691871643066406
+    ]
+  },
+  "proxy": {
+    "enabled": false,
+    "type": "",
+    "host": ""
+  },
+  "batteries": [
+    {
+      "percent": 100,
+      "status": "charged",
+      "time_left": "",
+      "health": "",
+      "cycle_count": 937,
+      "capacity": 76
+    }
+  ],
+  "top_processes": [
+    {
+      "pid": 13880,
+      "ppid": 7212,
+      "name": "proc1",
+      "command": "proc1.exe",
+      "cpu": 92.47885957931045,
+      "memory": 0.37533210240339776,
+      "memory_bytes": 79749120
+    },
+    {
+      "pid": 2532,
+      "ppid": 14820,
+      "name": "proc2",
+      "command": "proc2.exe",
+      "cpu": 12.330514610574728,
+      "memory": 0.02143653301862241,
+      "memory_bytes": 4554752
+    },
+    {
+      "pid": 7664,
+      "ppid": 11236,
+      "name": "proc3",
+      "command": "proc3.exe",
+      "cpu": 6.165257305287364,
+      "memory": 2.714902207384577,
+      "memory_bytes": 576851968
+    },
+    {
+      "pid": 1704,
+      "ppid": 416,
+      "name": "proc4",
+      "command": "proc4.exe",
+      "cpu": 6.165257305287364,
+      "memory": 0.22834148705537988,
+      "memory_bytes": 48517120
+    },
+    {
+      "pid": 14160,
+      "ppid": 13880,
+      "name": "proc5",
+      "command": "proc5.exe",
+      "cpu": 6.165257305287364,
+      "memory": 0.04616951131259053,
+      "memory_bytes": 9809920
+    }
+  ],
+  "process_collected_at": "2026-11-30T02:51:48.8261586+05:30",
+  "process_stale": false,
+  "process_watch": {
+    "enabled": true,
+    "cpu_threshold": 100,
+    "window": "5m0s"
+  },
+  "process_alerts": []
+}

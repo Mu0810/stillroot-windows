@@ -1,0 +1,5 @@
+
+# ========== clean run=20261101093000-4242-1234 session started at 2026-11-01 09:30:00 ==========
+[2026-11-01 09:30:01] [clean run=20261101093000-4242-1234] REMOVED C:\Users\sample\AppData\Local\Temp\build-cache (12.4MB)
+[2026-11-01 09:30:02] [clean run=20261101093000-4242-1234] REMOVED C:\Users\sample\AppData\Local\Café Notes\cache (3.1MB)
+[2026-11-01 09:30:03] [clean run=20261101093000-4242-1234] FAILED C:\Users\sample\AppData\Local\Locked [x86]\data (Access is denied)

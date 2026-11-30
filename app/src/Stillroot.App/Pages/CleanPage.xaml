@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Page
+    x:Class="Stillroot.App.Pages.CleanPage"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    NavigationCacheMode="Required">
+    <ScrollViewer>
+        <StackPanel Padding="36,28,36,36" Spacing="14" MaxWidth="1100" HorizontalAlignment="Stretch">
+            <StackPanel Spacing="2">
+                <TextBlock Text="Clean" Style="{StaticResource PageTitleStyle}" />
+                <TextBlock Text="Caches, logs and temporary files Stillroot can remove. Preview first: nothing is deleted until you confirm the list."
+                           Style="{StaticResource MutedTextStyle}" />
+            </StackPanel>
+
+            <Border Style="{StaticResource CardStyle}">
+                <StackPanel Spacing="10">
+                    <ToggleSwitch x:Name="GameMediaToggle" Header="Old game media" OffContent="Skip replays, screenshots and recordings"
+                                  OnContent="Include replays, screenshots and recordings older than 90 days (--game-media)"
+                                  Toggled="OnOptionsChanged" AutomationProperties.AutomationId="CleanGameMediaToggle" />
+                    <ToggleSwitch x:Name="GpuShadersToggle" Header="GPU shader caches" OffContent="Skip shader caches"
+                                  OnContent="Include shader caches; games rebuild them on next launch (--gpu-shaders)"
+                                  Toggled="OnOptionsChanged" AutomationProperties.AutomationId="CleanGpuShadersToggle" />
+                    <StackPanel Orientation="Horizontal" Spacing="8">
+                        <Button x:Name="PreviewButton" Click="OnPreview" Style="{StaticResource AccentButtonStyle}"
+                                AutomationProperties.AutomationId="CleanPreviewButton" AutomationProperties.Name="Preview clean">
+                            <StackPanel Orientation="Horizontal" Spacing="6">
+                                <FontIcon Glyph="&#xE721;" FontSize="14" />
+                                <TextBlock Text="Preview (dry run)" />
+                            </StackPanel>
+                        </Button>
+                        <Button x:Name="RunButton" Click="OnRun" IsEnabled="False" AutomationProperties.AutomationId="CleanRunButton"
+                                AutomationProperties.Name="Clean now">
+                            <StackPanel Orientation="Horizontal" Spacing="6">
+                                <FontIcon Glyph="&#xE74D;" FontSize="14" />
+                                <TextBlock Text="Clean now..." />
+                            </StackPanel>
+                        </Button>
+                        <Button x:Name="CancelButton" Content="Stop" Click="OnCancel" IsEnabled="False"
+                                AutomationProperties.AutomationId="CleanCancelButton" />
+                    </StackPanel>
+                </StackPanel>
+            </Border>
+
+            <StackPanel x:Name="ProgressPanel" Spacing="6" Visibility="Collapsed">
+                <ProgressBar IsIndeterminate="True" />
+                <TextBlock x:Name="ProgressText" Text=" " Style="{StaticResource MutedTextStyle}" AutomationProperties.AutomationId="CleanProgressText" />
+            </StackPanel>
+
+            <InfoBar x:Name="Info" IsOpen="False" AutomationProperties.AutomationId="CleanInfo" />
+
+            <Border Style="{StaticResource CardStyle}">
+                <StackPanel Spacing="4">
+                    <TextBlock x:Name="SummaryHeading" Text="Not previewed yet" Style="{StaticResource CaptionTextBlockStyle}"
+                               Foreground="{ThemeResource TextFillColorSecondaryBrush}" />
+                    <TextBlock x:Name="SummaryText" Text="Run a preview to see what can go." Style="{StaticResource SubtitleTextBlockStyle}"
+                               TextWrapping="Wrap" AutomationProperties.AutomationId="CleanSummaryText" />
+                    <TextBlock x:Name="SummaryDetail" Text=" " Style="{StaticResource MutedTextStyle}" IsTextSelectionEnabled="True"
+                               AutomationProperties.AutomationId="CleanSummaryDetail" />
+                </StackPanel>
+            </Border>
+
+            <StackPanel x:Name="ReportHost" Spacing="12" AutomationProperties.AutomationId="CleanReport" />
+        </StackPanel>
+    </ScrollViewer>
+</Page>

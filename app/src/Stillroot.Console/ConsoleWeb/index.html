@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:">
+<title>Stillroot console</title>
+<link rel="stylesheet" href="vendor/xterm/xterm.css">
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #1e1e1e; }
+  #terminal { position: absolute; inset: 6px; }
+</style>
+<script src="vendor/xterm/xterm.js"></script>
+<script src="vendor/addon-fit/addon-fit.js"></script>
+</head>
+<body>
+<div id="terminal"></div>
+<script src="console.js"></script>
+</body>
+</html>

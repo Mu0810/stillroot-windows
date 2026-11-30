@@ -1,0 +1,12 @@
+{
+    "logs":  {
+                 "operations":  "C:\\Users\\sample\\.config\\mole\\operations.log"
+             },
+    "limit":  50,
+    "sessions":  [
+
+                 ],
+    "operations":  [
+
+                   ]
+}

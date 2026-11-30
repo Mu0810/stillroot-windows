@@ -1,0 +1,9 @@
+[0;90m[DEBUG] Debug logging enabled. Session log: C:\Users\sample\.config\mole\mole_debug_session.log[0m
+  [0;90m[DEBUG] Could not bind cleanup path: C:\Users\sample\AppData\Local\Microsoft\Windows\WER\ReportArchive - Exception calling "Read" with "1" argument(s): "The system cannot find the path specified"[0m
+  [0;90m[DEBUG] Could not bind cleanup path: C:\Users\sample\AppData\Local\Microsoft\Windows\WER\ReportQueue - Exception calling "Read" with "1" argument(s): "The system cannot find the path specified"[0m
+  [0;90m[DEBUG] Could not bind cleanup path: C:\Users\sample\AppData\Local\CrashDumps - Exception calling "Read" with "1" argument(s): "The system cannot find the file specified"[0m
+  [0;90m[DEBUG] Could not enumerate directory before removal: C:\Users\sample\AppData\Local\npm-cache - Cleanup walk timed out[0m
+  [0;90m[DEBUG] Docker build cache kept: cleanup roots cannot be verified against the whitelist[0m
+
+[0;90mDebug session log saved to:[0m C:\Users\sample\.config\mole\mole_debug_session.log
+

@@ -1,0 +1,38 @@
+Stillroot for Windows
+Copyright 2026 Manis. All rights reserved.
+
+Stillroot app made by Manis.
+
+Scope
+This notice covers only the original Stillroot code and assets: the Stillroot app, its libraries
+(Stillroot.exe, Stillroot.dll, Stillroot.Core.dll, Stillroot.Console.dll and their resources), its build
+scripts and its documentation. No licence to copy, change or share these is granted, except as the law
+allows.
+
+Third-party parts
+Every third-party part stays under its own licence. Nothing in this file changes, limits or replaces
+those licences.
+
+Cleaning engine: Mole by tw93 and contributors, GPL-3.0, included unmodified.
+Manis makes no claim to Mole. Mole is not original Stillroot code, is not covered by this notice, and
+remains under the GNU General Public License v3.0.
+
+x64 and ARM64 zips
+These ship THIRD-PARTY-NOTICES.txt, the licence texts in licenses\ and ConsoleWeb\vendor\, the cleaning
+engine with its licence in engine\mole\ (engine\mole\LICENSE), and the engine source in engine\source\.
+
+Source zip
+This does not include the cleaning engine or its source. engine\fetch-engine.ps1 downloads the engine
+with its licence. app\tools\fetch-mole-source.ps1 downloads the engine source, which holds its licence.
+It carries these third-party files, each under its own licence (MIT):
+- app\src\Stillroot.Console\ConsoleWeb\vendor\xterm\: xterm.js 6.0.0 (xterm.js, xterm.css, package.json,
+  LICENSE)
+- app\src\Stillroot.Console\ConsoleWeb\vendor\addon-fit\: addon-fit 0.11.0 (addon-fit.js, package.json,
+  LICENSE)
+- app\packaging\licenses\CsWinRT-LICENSE.txt: the CsWinRT licence text
+
+Test data
+app\tests\Stillroot.Tests\Fixtures\ (source zip only) holds captured output of the cleaning engine, with
+personal names and paths replaced, and in synthetic\ samples made in the same output format. These files
+are kept as test data. They are not original Stillroot code and are not covered by the all-rights-reserved
+terms above.

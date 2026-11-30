@@ -1,0 +1,32 @@
+{
+  "scan_status": "complete",
+  "path": "C:\\Users\\sample\\AppData\\Local\\Temp\\stillroot-analyze-fixture-94e5e7ae",
+  "overview": false,
+  "entries": [
+    {
+      "scan_status": "complete",
+      "name": "sub",
+      "path": "C:\\Users\\sample\\AppData\\Local\\Temp\\stillroot-analyze-fixture-94e5e7ae\\sub",
+      "size": 215040,
+      "is_dir": true
+    },
+    {
+      "scan_status": "complete",
+      "name": "b.bin",
+      "path": "C:\\Users\\sample\\AppData\\Local\\Temp\\stillroot-analyze-fixture-94e5e7ae\\b.bin",
+      "size": 65536,
+      "is_dir": false,
+      "last_access": "2026-11-29T21:22:02Z"
+    },
+    {
+      "scan_status": "complete",
+      "name": "a.txt",
+      "path": "C:\\Users\\sample\\AppData\\Local\\Temp\\stillroot-analyze-fixture-94e5e7ae\\a.txt",
+      "size": 1024,
+      "is_dir": false,
+      "last_access": "2026-11-29T21:22:02Z"
+    }
+  ],
+  "total_size": 281600,
+  "total_files": 4
+}

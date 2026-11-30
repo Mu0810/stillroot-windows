@@ -1,0 +1,612 @@
+[
+    {
+        "name":  "Sample App 01",
+        "id":  "registry:HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\SampleApp01",
+        "source":  "Registry",
+        "version":  "158.0.4370.45",
+        "publisher":  "Sample Publisher 01",
+        "path":  "C:\\Program Files\\Sample App 01",
+        "size":  "2.88GB",
+        "size_bytes":  3089937408
+    },
+    {
+        "name":  "Sample App 02",
+        "id":  "registry:HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\SampleApp02",
+        "source":  "Registry",
+        "version":  "0.13.1",
+        "publisher":  "Sample Publisher 02",
+        "path":  "",
+        "size":  "1.22GB",
+        "size_bytes":  1311547392
+    },
+    {
+        "name":  "Sample App 03",
+        "id":  "registry:HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\SampleApp03",
+        "source":  "Registry",
+        "version":  "1.5.49",
+        "publisher":  "Sample Publisher 03",
+        "path":  "C:\\Program Files\\Sample App 03",
+        "size":  "1.09GB",
+        "size_bytes":  1166426112
+    },
+    {
+        "name":  "Sample App 04",
+        "id":  "package:Sample.App04_1.0.0.0_x64__sample0000",
+        "source":  "WindowsStore",
+        "version":  "6.28899.6.0",
+        "publisher":  "Sample Publisher 04",
+        "path":  "C:\\Program Files\\Sample App 04",
+        "size":  "764.4MB",
+        "size_bytes":  801507328
+    },
+    {
+        "name":  "Sample App 05",
+        "id":  "package:Sample.App05_1.0.0.0_x64__sample0000",
+        "source":  "WindowsStore",
+        "version":  "11.2609.15.0",
+        "publisher":  "Sample Publisher 05",
+        "path":  "C:\\Program Files\\Sample App 05",
+        "size":  "586.0MB",
+        "size_bytes":  614441984
+    },
+    {
+        "name":  "Sample App 06",
+        "id":  "registry:HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\SampleApp06",
+        "source":  "Registry",
+        "version":  "158.1.100.59",
+        "publisher":  "Sample Publisher 06",
+        "path":  "C:\\Program Files\\Sample App 06",
+        "size":  "557.4MB",
+        "size_bytes":  584515584
+    },
+    {
+        "name":  "Sample App 07",
+        "id":  "registry:HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\SampleApp07",
+        "source":  "Registry",
+        "version":  "26.212.1029.0006",
+        "publisher":  "Sample Publisher 07",
+        "path":  "",
+        "size":  "545.6MB",
+        "size_bytes":  572059648
+    },
+    {
+        "name":  "Sample App 08",
+        "id":  "registry:HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\SampleApp08",
+        "source":  "Registry",
+        "version":  "26.212.1029.0006",
+        "publisher":  "Sample Publisher 01",
+        "path":  "",
+        "size":  "545.6MB",
+        "size_bytes":  572059648
+    },
+    {
+        "name":  "Sample App 09",
+        "id":  "package:Sample.App09_1.0.0.0_x64__sample0000",
+        "source":  "WindowsStore",
+        "version":  "11.2609.441.0",
+        "publisher":  "Sample Publisher 02",
+        "path":  "C:\\Program Files\\Sample App 09",
+        "size":  "436.5MB",
+        "size_bytes":  457720832
+    },
+    {
+        "name":  "Sample App 10",
+        "id":  "registry:HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\SampleApp10",
+        "source":  "Registry",
+        "version":  "3.6.2.0",
+        "publisher":  "Sample Publisher 03",
+        "path":  "",
+        "size":  "433.3MB",
+        "size_bytes":  454370304
+    },
+    {
+        "name":  "Sample App 11",
+        "id":  "registry:HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\SampleApp11",
+        "source":  "Registry",
+        "version":  "2026.9.8-1",
+        "publisher":  "Sample Publisher 04",
+        "path":  "C:\\Program Files\\Sample App 11",
+        "size":  "391.2MB",
+        "size_bytes":  410252288
+    },
+    {
+        "name":  "Sample App 12",
+        "id":  "package:Sample.App12_1.0.0.0_x64__sample0000",
+        "source":  "WindowsStore",
+        "version":  "26260.1717.5229.7049",
+        "publisher":  "Sample Publisher 05",
+        "path":  "C:\\Program Files\\Sample App 12",
+        "size":  "357.4MB",
+        "size_bytes":  374749184
+    },
+    {
+        "name":  "Sample App 13",
+        "id":  "package:Sample.App13_1.0.0.0_x64__sample0000",
+        "source":  "WindowsStore",
+        "version":  "2612.1001.25.0",
+        "publisher":  "Sample Publisher 06",
+        "path":  "C:\\Program Files\\Sample App 13",
+        "size":  "353.1MB",
+        "size_bytes":  370300928
+    },
+    {
+        "name":  "Sample App 14",
+        "id":  "registry:HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\SampleApp14",
+        "source":  "Registry",
+        "version":  "9.19.0218",
+        "publisher":  "Sample Publisher 07",
+        "path":  "C:\\Program Files\\Sample App 14",
+        "size":  "203.7MB",
+        "size_bytes":  213615616
+    },
+    {
+        "name":  "Sample App 15",
+        "id":  "package:Sample.App15_1.0.0.0_x64__sample0000",
+        "source":  "WindowsStore",
+        "version":  "1.26101.119.0",
+        "publisher":  "Sample Publisher 01",
+        "path":  "C:\\Program Files\\Sample App 15",
+        "size":  "180.5MB",
+        "size_bytes":  189299712
+    },
+    {
+        "name":  "Sample App 16",
+        "id":  "package:Sample.App16_1.0.0.0_x64__sample0000",
+        "source":  "WindowsStore",
+        "version":  "526.28801.60.0",
+        "publisher":  "Sample Publisher 02",
+        "path":  "C:\\Program Files\\Sample App 16",
+        "size":  "161.2MB",
+        "size_bytes":  169041920
+    },
+    {
+        "name":  "Sample App 17 \u2014 Edition",
+        "id":  "package:Sample.App17_1.0.0.0_x64__sample0000",
+        "source":  "WindowsStore",
+        "version":  "13.2.4.0",
+        "publisher":  "Sample Publisher 03",
+        "path":  "C:\\Program Files\\Sample App 17",
+        "size":  "145.3MB",
+        "size_bytes":  152410112
+    },
+    {
+        "name":  "Sample App 18",
+        "id":  "package:Sample.App18_1.0.0.0_x64__sample0000",
+        "source":  "WindowsStore",
+        "version":  "1.100.5688.0",
+        "publisher":  "Sample Publisher 04",
+        "path":  "C:\\Program Files\\Sample App 18",
+        "size":  "124.6MB",
+        "size_bytes":  130657280
+    },
+    {
+        "name":  "Sample App 19",
+        "id":  "registry:HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\SampleApp19",
+        "source":  "Registry",
+        "version":  "26.13.1",
+        "publisher":  "Sample Publisher 05",
+        "path":  "",
+        "size":  "111.2MB",
+        "size_bytes":  116622336
+    },
+    {
+        "name":  "Sample App 20",
+        "id":  "package:Sample.App20_1.0.0.0_x64__sample0000",
+        "source":  "WindowsStore",
+        "version":  "3.12.2800.0",
+        "publisher":  "Sample Publisher 06",
+        "path":  "C:\\Program Files\\Sample App 20",
+        "size":  "102.3MB",
+        "size_bytes":  107257856
+    },
+    {
+        "name":  "Sample App 21",
+        "id":  "package:Sample.App21_1.0.0.0_x64__sample0000",
+        "source":  "WindowsStore",
+        "version":  "2.2609.102.0",
+        "publisher":  "Sample Publisher 07",
+        "path":  "C:\\Program Files\\Sample App 21",
+        "size":  "78.5MB",
+        "size_bytes":  82361344
+    },
+    {
+        "name":  "Sample App 22",
+        "id":  "package:Sample.App22_1.0.0.0_x64__sample0000",
+        "source":  "WindowsStore",
+        "version":  "1.2026.1013.100",
+        "publisher":  "Sample Publisher 01",
+        "path":  "C:\\Program Files\\Sample App 22",
+        "size":  "76.5MB",
+        "size_bytes":  80180224
+    },
+    {
+        "name":  "Sample App 23 \u0026 Tools",
+        "id":  "package:Sample.App23_1.0.0.0_x64__sample0000",
+        "source":  "WindowsStore",
+        "version":  "4.27.9181.0",
+        "publisher":  "Sample Publisher 02",
+        "path":  "C:\\Program Files\\Sample App 23",
+        "size":  "75.9MB",
+        "size_bytes":  79549440
+    },
+    {
+        "name":  "Sample App 24",
+        "id":  "package:Sample.App24_1.0.0.0_x64__sample0000",
+        "source":  "WindowsStore",
+        "version":  "4.7.10220.0",
+        "publisher":  "Sample Publisher 03",
+        "path":  "C:\\Program Files\\Sample App 24",
+        "size":  "64.3MB",
+        "size_bytes":  67433472
+    },
+    {
+        "name":  "Sample App 25",
+        "id":  "package:Sample.App25_1.0.0.0_x64__sample0000",
+        "source":  "WindowsStore",
+        "version":  "11.2609.11.0",
+        "publisher":  "Sample Publisher 04",
+        "path":  "C:\\Program Files\\Sample App 25",
+        "size":  "36.4MB",
+        "size_bytes":  38149120
+    },
+    {
+        "name":  "Sample App 26",
+        "id":  "package:Sample.App26_1.0.0.0_x64__sample0000",
+        "source":  "WindowsStore",
+        "version":  "4.54.63045.0",
+        "publisher":  "Sample Publisher 05",
+        "path":  "C:\\Program Files\\Sample App 26",
+        "size":  "29.4MB",
+        "size_bytes":  30871552
+    },
+    {
+        "name":  "Sample App 27",
+        "id":  "package:Sample.App27_1.0.0.0_x64__sample0000",
+        "source":  "WindowsStore",
+        "version":  "2026.2608.1.0",
+        "publisher":  "Sample Publisher 06",
+        "path":  "C:\\Program Files\\Sample App 27",
+        "size":  "23.1MB",
+        "size_bytes":  24206336
+    },
+    {
+        "name":  "Sample App 28",
+        "id":  "package:Sample.App28_1.0.0.0_x64__sample0000",
+        "source":  "WindowsStore",
+        "version":  "1.25.3131.0",
+        "publisher":  "Sample Publisher 07",
+        "path":  "C:\\Program Files\\Sample App 28",
+        "size":  "18.5MB",
+        "size_bytes":  19434496
+    },
+    {
+        "name":  "Sample App 29",
+        "id":  "package:Sample.App29_1.0.0.0_x64__sample0000",
+        "source":  "WindowsStore",
+        "version":  "11.2607.0.0",
+        "publisher":  "Sample Publisher 01",
+        "path":  "C:\\Program Files\\Sample App 29",
+        "size":  "18.4MB",
+        "size_bytes":  19292160
+    },
+    {
+        "name":  "Sample App 30",
+        "id":  "package:Sample.App30_1.0.0.0_x64__sample0000",
+        "source":  "WindowsStore",
+        "version":  "11.2609.11.0",
+        "publisher":  "Sample Publisher 02",
+        "path":  "C:\\Program Files\\Sample App 30",
+        "size":  "17.7MB",
+        "size_bytes":  18548736
+    },
+    {
+        "name":  "Sample App 31",
+        "id":  "package:Sample.App31_1.0.0.0_x64__sample0000",
+        "source":  "WindowsStore",
+        "version":  "1.1.137.0",
+        "publisher":  "Sample Publisher 03",
+        "path":  "C:\\Program Files\\Sample App 31",
+        "size":  "17.6MB",
+        "size_bytes":  18444288
+    },
+    {
+        "name":  "Sample App 32",
+        "id":  "package:Sample.App32_1.0.0.0_x64__sample0000",
+        "source":  "WindowsStore",
+        "version":  "12.130.16001.0",
+        "publisher":  "Sample Publisher 04",
+        "path":  "C:\\Program Files\\Sample App 32",
+        "size":  "17.6MB",
+        "size_bytes":  18441216
+    },
+    {
+        "name":  "Sample App 33",
+        "id":  "package:Sample.App33_1.0.0.0_x64__sample0000",
+        "source":  "WindowsStore",
+        "version":  "1.2.65.0",
+        "publisher":  "Sample Publisher 05",
+        "path":  "C:\\Program Files\\Sample App 33",
+        "size":  "15.1MB",
+        "size_bytes":  15835136
+    },
+    {
+        "name":  "Sample App 34",
+        "id":  "package:Sample.App34_1.0.0.0_x64__sample0000",
+        "source":  "WindowsStore",
+        "version":  "1.2.162.0",
+        "publisher":  "Sample Publisher 06",
+        "path":  "C:\\Program Files\\Sample App 34",
+        "size":  "14.8MB",
+        "size_bytes":  15466496
+    },
+    {
+        "name":  "Sample App 35",
+        "id":  "package:Sample.App35_1.0.0.0_x64__sample0000",
+        "source":  "WindowsStore",
+        "version":  "1.1.51.0",
+        "publisher":  "Sample Publisher 07",
+        "path":  "C:\\Program Files\\Sample App 35",
+        "size":  "11.6MB",
+        "size_bytes":  12175360
+    },
+    {
+        "name":  "Sample App 36",
+        "id":  "package:Sample.App36_1.0.0.0_x64__sample0000",
+        "source":  "WindowsStore",
+        "version":  "1.24.10001.0",
+        "publisher":  "Sample Publisher 01",
+        "path":  "C:\\Program Files\\Sample App 36",
+        "size":  "11.5MB",
+        "size_bytes":  12109824
+    },
+    {
+        "name":  "Sample App 37",
+        "id":  "package:Sample.App37_1.0.0.0_x64__sample0000",
+        "source":  "WindowsStore",
+        "version":  "2.5.48.0",
+        "publisher":  "Sample Publisher 02",
+        "path":  "C:\\Program Files\\Sample App 37",
+        "size":  "9.8MB",
+        "size_bytes":  10255360
+    },
+    {
+        "name":  "Sample App 38",
+        "id":  "package:Sample.App38_1.0.0.0_x64__sample0000",
+        "source":  "WindowsStore",
+        "version":  "3.30100.101.0",
+        "publisher":  "Sample Publisher 03",
+        "path":  "C:\\Program Files\\Sample App 38",
+        "size":  "6.0MB",
+        "size_bytes":  6253568
+    },
+    {
+        "name":  "Sample App 39",
+        "id":  "package:Sample.App39_1.0.0.0_x64__sample0000",
+        "source":  "WindowsStore",
+        "version":  "1.2.20.0",
+        "publisher":  "Sample Publisher 04",
+        "path":  "C:\\Program Files\\Sample App 39",
+        "size":  "5.8MB",
+        "size_bytes":  6128640
+    },
+    {
+        "name":  "Sample App 40",
+        "id":  "package:Sample.App40_1.0.0.0_x64__sample0000",
+        "source":  "WindowsStore",
+        "version":  "2.1.51.0",
+        "publisher":  "Sample Publisher 05",
+        "path":  "C:\\Program Files\\Sample App 40",
+        "size":  "4.9MB",
+        "size_bytes":  5174272
+    },
+    {
+        "name":  "Sample App 41",
+        "id":  "package:Sample.App41_1.0.0.0_x64__sample0000",
+        "source":  "WindowsStore",
+        "version":  "1.1.57.0",
+        "publisher":  "Sample Publisher 06",
+        "path":  "C:\\Program Files\\Sample App 41",
+        "size":  "4.4MB",
+        "size_bytes":  4632576
+    },
+    {
+        "name":  "Sample App 42",
+        "id":  "package:Sample.App42_1.0.0.0_x64__sample0000",
+        "source":  "WindowsStore",
+        "version":  "2.0.35.0",
+        "publisher":  "Sample Publisher 07",
+        "path":  "C:\\Program Files\\Sample App 42",
+        "size":  "4.1MB",
+        "size_bytes":  4348928
+    },
+    {
+        "name":  "Sample App 43",
+        "id":  "package:Sample.App43_1.0.0.0_x64__sample0000",
+        "source":  "WindowsStore",
+        "version":  "1.398.9.0",
+        "publisher":  "Sample Publisher 01",
+        "path":  "C:\\Program Files\\Sample App 43",
+        "size":  "3.9MB",
+        "size_bytes":  4136960
+    },
+    {
+        "name":  "Sample App 44",
+        "id":  "package:Sample.App44_1.0.0.0_x64__sample0000",
+        "source":  "WindowsStore",
+        "version":  "2.5.42.0",
+        "publisher":  "Sample Publisher 02",
+        "path":  "C:\\Program Files\\Sample App 44",
+        "size":  "3.2MB",
+        "size_bytes":  3351552
+    },
+    {
+        "name":  "Sample App 45",
+        "id":  "package:Sample.App45_1.0.0.0_x64__sample0000",
+        "source":  "WindowsStore",
+        "version":  "1.2511.9.0",
+        "publisher":  "Sample Publisher 03",
+        "path":  "C:\\Program Files\\Sample App 45",
+        "size":  "2.8MB",
+        "size_bytes":  2907136
+    },
+    {
+        "name":  "Sample App 46",
+        "id":  "package:Sample.App46_1.0.0.0_x64__sample0000",
+        "source":  "WindowsStore",
+        "version":  "1.6.19.0",
+        "publisher":  "Sample Publisher 04",
+        "path":  "C:\\Program Files\\Sample App 46",
+        "size":  "2.7MB",
+        "size_bytes":  2881536
+    },
+    {
+        "name":  "Sample App 47",
+        "id":  "package:Sample.App47_1.0.0.0_x64__sample0000",
+        "source":  "WindowsStore",
+        "version":  "0.26101.77.0",
+        "publisher":  "Sample Publisher 05",
+        "path":  "C:\\Program Files\\Sample App 47",
+        "size":  "2.3MB",
+        "size_bytes":  2398208
+    },
+    {
+        "name":  "Sample App 48",
+        "id":  "package:Sample.App48_1.0.0.0_x64__sample0000",
+        "source":  "WindowsStore",
+        "version":  "2.0.56.0",
+        "publisher":  "Sample Publisher 06",
+        "path":  "C:\\Program Files\\Sample App 48",
+        "size":  "1.9MB",
+        "size_bytes":  2038784
+    },
+    {
+        "name":  "Sample App 49",
+        "id":  "package:Sample.App49_1.0.0.0_x64__sample0000",
+        "source":  "WindowsStore",
+        "version":  "1.2.32.0",
+        "publisher":  "Sample Publisher 07",
+        "path":  "C:\\Program Files\\Sample App 49",
+        "size":  "1.8MB",
+        "size_bytes":  1886208
+    },
+    {
+        "name":  "Sample App 50",
+        "id":  "package:Sample.App50_1.0.0.0_x64__sample0000",
+        "source":  "WindowsStore",
+        "version":  "1.1.192.0",
+        "publisher":  "Sample Publisher 01",
+        "path":  "C:\\Program Files\\Sample App 50",
+        "size":  "1.3MB",
+        "size_bytes":  1381376
+    },
+    {
+        "name":  "Sample App 51",
+        "id":  "package:Sample.App51_1.0.0.0_x64__sample0000",
+        "source":  "WindowsStore",
+        "version":  "1.1.127.0",
+        "publisher":  "Sample Publisher 02",
+        "path":  "C:\\Program Files\\Sample App 51",
+        "size":  "1.0MB",
+        "size_bytes":  1084416
+    },
+    {
+        "name":  "Sample App 52",
+        "id":  "package:Sample.App52_1.0.0.0_x64__sample0000",
+        "source":  "WindowsStore",
+        "version":  "0.179.8901.0",
+        "publisher":  "Sample Publisher 03",
+        "path":  "C:\\Program Files\\Sample App 52",
+        "size":  "985KB",
+        "size_bytes":  1008640
+    },
+    {
+        "name":  "Sample App 53",
+        "id":  "package:Sample.App53_1.0.0.0_x64__sample0000",
+        "source":  "WindowsStore",
+        "version":  "1.2.47.0",
+        "publisher":  "Sample Publisher 04",
+        "path":  "C:\\Program Files\\Sample App 53",
+        "size":  "921KB",
+        "size_bytes":  943104
+    },
+    {
+        "name":  "Sample App 54",
+        "id":  "package:Sample.App54_1.0.0.0_x64__sample0000",
+        "source":  "WindowsStore",
+        "version":  "1.0.2.0",
+        "publisher":  "Sample Publisher 05",
+        "path":  "C:\\Program Files\\Sample App 54",
+        "size":  "918KB",
+        "size_bytes":  940032
+    },
+    {
+        "name":  "Sample App 55",
+        "id":  "package:Sample.App55_1.0.0.0_x64__sample0000",
+        "source":  "WindowsStore",
+        "version":  "4.0.6105.0",
+        "publisher":  "Sample Publisher 06",
+        "path":  "C:\\Program Files\\Sample App 55",
+        "size":  "901KB",
+        "size_bytes":  922624
+    },
+    {
+        "name":  "Sample App 56",
+        "id":  "package:Sample.App56_1.0.0.0_x64__sample0000",
+        "source":  "WindowsStore",
+        "version":  "1.123.11001.0",
+        "publisher":  "Sample Publisher 07",
+        "path":  "C:\\Program Files\\Sample App 56",
+        "size":  "823KB",
+        "size_bytes":  842752
+    },
+    {
+        "name":  "Sample App 57",
+        "id":  "package:Sample.App57_1.0.0.0_x64__sample0000",
+        "source":  "WindowsStore",
+        "version":  "1.0.2165.0",
+        "publisher":  "Sample Publisher 01",
+        "path":  "C:\\Program Files\\Sample App 57",
+        "size":  "516KB",
+        "size_bytes":  528384
+    },
+    {
+        "name":  "Sample App 58",
+        "id":  "package:Sample.App58_1.0.0.0_x64__sample0000",
+        "source":  "WindowsStore",
+        "version":  "2026.11.11081.0",
+        "publisher":  "Sample Publisher 02",
+        "path":  "C:\\Program Files\\Sample App 58",
+        "size":  "Unknown",
+        "size_bytes":  null
+    },
+    {
+        "name":  "Sample App 59",
+        "id":  "registry:HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\SampleApp59",
+        "source":  "Registry",
+        "version":  "01/05/2012 2.0000.0.1",
+        "publisher":  "Sample Publisher 03",
+        "path":  "",
+        "size":  "Unknown",
+        "size_bytes":  null
+    },
+    {
+        "name":  "Sample App 60",
+        "id":  "registry:HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\SampleApp60",
+        "source":  "Registry",
+        "version":  null,
+        "publisher":  null,
+        "path":  "",
+        "size":  "Unknown",
+        "size_bytes":  null
+    },
+    {
+        "name":  "Sample App 61",
+        "id":  "registry:HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\SampleApp61",
+        "source":  "Registry",
+        "version":  "12/24/2011 2.0000.0.0",
+        "publisher":  "Sample Publisher 04",
+        "path":  "",
+        "size":  "Unknown",
+        "size_bytes":  null
+    }
+]

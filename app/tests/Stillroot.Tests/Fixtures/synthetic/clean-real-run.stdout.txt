@@ -1,0 +1,24 @@
+
+[1;35mClean Your Windows[0m
+
+[90m? Use --dry-run to preview, --whitelist to manage protected paths[0m
+
+[34m?[0m Microsoft Windows 11 Pro | Free space: 271.71GB
+
+[1;35m? User essentials[0m
+  [0;32mû [0mNothing to tidy
+
+[1;35m? Browser caches[0m
+  [0;32mû [0mEdge Cache [0;32m(2 items, 142.9MB)[0m
+  [0;32mû [0mEdge Code Cache [0;32m(2 items, 34.3MB)[0m
+
+[1;35m? Developer tools[0m
+  [0;32mû [0mNuGet HTTP cache [0;32m(1 item, 554.3MB)[0m
+  [0;33m? [0mpip cache is in use, skipped
+
+======================================================================
+[0;34mCleanup complete[0m
+Removed: [0;32m731.5MB[0m | Items: 5
+Free space: 272.42GB
+======================================================================
+

@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Page
+    x:Class="Stillroot.App.Pages.InstallerPage"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    NavigationCacheMode="Required">
+    <ScrollViewer>
+        <StackPanel Padding="36,28,36,36" Spacing="14" MaxWidth="1100" HorizontalAlignment="Stretch">
+            <StackPanel Spacing="2">
+                <TextBlock Text="Installer" Style="{StaticResource PageTitleStyle}" />
+                <TextBlock Text="Old Windows Installer packages (.msi) in your Downloads folder. Stillroot moves the ones you pick to the Recycle Bin."
+                           Style="{StaticResource MutedTextStyle}" />
+            </StackPanel>
+
+            <StackPanel Orientation="Horizontal" Spacing="8">
+                <Button x:Name="PreviewButton" Click="OnPreview" Style="{StaticResource AccentButtonStyle}"
+                        AutomationProperties.AutomationId="InstallerPreviewButton" AutomationProperties.Name="Preview installer cleanup">
+                    <StackPanel Orientation="Horizontal" Spacing="6">
+                        <FontIcon Glyph="&#xE721;" FontSize="14" />
+                        <TextBlock Text="Preview (dry run)" />
+                    </StackPanel>
+                </Button>
+                <Button x:Name="RunButton" Click="OnRun" IsEnabled="False" AutomationProperties.AutomationId="InstallerRunButton"
+                        AutomationProperties.Name="Remove installers in the console">
+                    <StackPanel Orientation="Horizontal" Spacing="6">
+                        <FontIcon Glyph="&#xE756;" FontSize="14" />
+                        <TextBlock Text="Remove in the console..." />
+                    </StackPanel>
+                </Button>
+                <Button x:Name="CancelButton" Content="Stop" Click="OnCancel" IsEnabled="False" AutomationProperties.AutomationId="InstallerCancelButton" />
+            </StackPanel>
+
+            <ProgressBar x:Name="Progress" IsIndeterminate="True" Visibility="Collapsed" />
+            <InfoBar x:Name="Info" IsOpen="False" AutomationProperties.AutomationId="InstallerInfo" />
+
+            <Border Style="{StaticResource CardStyle}">
+                <StackPanel Spacing="4">
+                    <TextBlock x:Name="SummaryHeading" Text="Not previewed yet" Style="{StaticResource CaptionTextBlockStyle}"
+                               Foreground="{ThemeResource TextFillColorSecondaryBrush}" />
+                    <TextBlock x:Name="SummaryText" Text="Run a preview to see which installer files could go." Style="{StaticResource SubtitleTextBlockStyle}"
+                               TextWrapping="Wrap" AutomationProperties.AutomationId="InstallerSummaryText" />
+                    <TextBlock x:Name="SummaryDetail" Text=" " Style="{StaticResource MutedTextStyle}" IsTextSelectionEnabled="True"
+                               AutomationProperties.AutomationId="InstallerSummaryDetail" />
+                </StackPanel>
+            </Border>
+
+            <InfoBar IsOpen="True" IsClosable="False" Severity="Informational" Title="How a real cleanup runs"
+                     Message="After the preview, Remove in the console opens the file picker on this page, then its Continue? (y/N). You choose and answer there; Stillroot never types for you. Chosen files go to the Recycle Bin." />
+
+            <Border x:Name="ConsoleHost" Visibility="Collapsed" Height="460" Style="{StaticResource CardStyle}" Padding="12"
+                    AutomationProperties.AutomationId="InstallerConsoleHost" />
+
+            <StackPanel x:Name="ReportHost" Spacing="12" AutomationProperties.AutomationId="InstallerReport" />
+        </StackPanel>
+    </ScrollViewer>
+</Page>

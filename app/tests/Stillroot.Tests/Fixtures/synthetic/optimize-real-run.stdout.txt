@@ -1,0 +1,16 @@
+
+[1;35mOptimize and Maintain[0m
+
+[34m?[0m System  10.9/19.8GB RAM | 74/346GB Disk | Uptime 0d
+
+[34m? Disk Optimization[0m
+  [33m?[0m Requires administrator privileges
+
+[34m? DNS Cache[0m
+  [32mû[0m DNS cache flushed
+
+======================================================================
+[0;34mOptimization complete[0m
+Optimizations applied: 1
+======================================================================
+
