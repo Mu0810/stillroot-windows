@@ -3,9 +3,9 @@ Stillroot for Windows {{VERSION}} ({{ARCH}})
 Stillroot is a desktop disk cleanup app: clean, uninstall, optimize, analyze, status, purge, installer and
 history. It shows a preview first and asks before anything is removed.
 
-Stillroot app made by Manis.
+Stillroot app made by Manish.
 Cleaning engine: Mole by tw93 and contributors, GPL-3.0, included unmodified.
-Copyright 2026 Manis. All rights reserved. LICENSE covers the original Stillroot code only; every bundled
+Copyright 2026 Manish. All rights reserved. LICENSE covers the original Stillroot code only; every bundled
 third-party part keeps its own licence (THIRD-PARTY-NOTICES.txt).
 
 Start
