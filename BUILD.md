@@ -1,4 +1,4 @@
-# Building Stillroot for Windows 0.3.1
+# Building Stillroot for Windows 0.3.2
 
 Run every command from this folder (Root) in Windows PowerShell 5.1, without admin rights. No Visual Studio is
 needed. Root holds `app` (the sources), `engine` (how to fetch the Mole engine) and, once set up, `.tools`.

@@ -55,7 +55,7 @@ public sealed partial class SettingsPage : Page
         ShowSafeLog();
 
         string version = typeof(SettingsPage).Assembly.GetCustomAttribute<AssemblyInformationalVersionAttribute>()?.InformationalVersion ?? "0.3";
-        AboutText.Text = $"Stillroot for Windows {version.Split('+')[0]}. Stillroot app made by Manis.";
+        AboutText.Text = $"Stillroot for Windows {version.Split('+')[0]}. Stillroot app made by Manish.";
         MoleLicenseText.Text = File.Exists(layout.LicenseFile) ? File.ReadAllText(layout.LicenseFile) : "LICENSE not found in the engine folder.";
 
         LoadEditor(MoleConfigFiles.Whitelist, WhitelistEditor, WhitelistStatus);

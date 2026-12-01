@@ -4,7 +4,7 @@
 
 A native Windows app for the Mole cleaning engine. It shows you what it would remove first, and deletes nothing until you confirm the list.
 
-![version 0.3.1](https://img.shields.io/badge/version-0.3.1-8a5cf6)
+![version 0.3.2](https://img.shields.io/badge/version-0.3.2-8a5cf6)
 ![tested on Windows 11 x64](https://img.shields.io/badge/tested%20on-Windows%2011%20x64-0078d4)
 ![build from source](https://img.shields.io/badge/install-build%20from%20source-555555)
 ![licence: all rights reserved](https://img.shields.io/badge/licence-all%20rights%20reserved-555555)
@@ -58,7 +58,7 @@ Text version:
 This repo is source only. There is no GitHub release and no installer.
 
 1. Build it with the steps in [BUILD.md](BUILD.md).
-2. `powershell -NoProfile -ExecutionPolicy Bypass -File app\build.ps1 -Stage app` runs the tests and a safe-mode UI check, then publishes `app\publish\win-x64\Stillroot.exe`.
+2. `powershell -NoProfile -ExecutionPolicy Bypass -File app\build.ps1 -Stage app` runs the tests, publishes `app\publish\win-x64\Stillroot.exe`, then checks it in safe mode.
 3. Run that `Stillroot.exe`.
 
 **Safe mode.** Set `STILLROOT_SAFE=1` before you start the app:

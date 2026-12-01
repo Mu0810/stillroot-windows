@@ -6,13 +6,13 @@
     <ImplicitUsings>enable</ImplicitUsings>
     <Deterministic>true</Deterministic>
     <!-- Owner of the original Stillroot code. Mole (engine\mole) keeps its own authors and GPL-3.0 licence. -->
-    <Company>Manis</Company>
-    <Authors>Manis</Authors>
+    <Company>Manish</Company>
+    <Authors>Manish</Authors>
     <Product>Stillroot for Windows</Product>
-    <Copyright>Copyright 2026 Manis. All rights reserved.</Copyright>
+    <Copyright>Copyright 2026 Manish. All rights reserved.</Copyright>
     <!-- All rights reserved is no SPDX licence: the licence is the file app\LICENSE, never a PackageLicenseExpression. -->
     <PackageLicenseFile>LICENSE</PackageLicenseFile>
-    <Version>0.3.1</Version>
+    <Version>0.3.2</Version>
     <SatelliteResourceLanguages>en</SatelliteResourceLanguages>
     <GenerateDocumentationFile>false</GenerateDocumentationFile>
     <!-- No local path in a shipped binary (r5-review #3): no PDB in any build or publish, and every path the
